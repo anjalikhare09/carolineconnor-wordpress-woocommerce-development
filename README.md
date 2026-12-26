@@ -1,122 +1,34 @@
+# Caroline Connor — WordPress & WooCommerce Development
 
-<div align="left">
+![Caroline Connor project portfolio](carolineconnor-project-banner.webp)
 
-# Caroline Connor – Trauma Coaching & Therapy
+**Developer:** Anjali Khare  
+**Project:** Trauma coaching and wellness website  
+**Live website:** [Caroline Connor](https://carolineconnor.com.au/)
 
-<a href="https://carolineconnor.com.au" target="_blank">🌐 Visit Website</a>
+## Project overview
 
-![WordPress](https://img.shields.io/badge/Platform-WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Coaching](https://img.shields.io/badge/Category-Trauma%20Coaching-blue?style=for-the-badge)
-![Therapy](https://img.shields.io/badge/Service-Therapy%20%26%20Wellbeing-purple?style=for-the-badge)
+A client website developed, customized and redesigned by Anjali Khare, with ongoing maintenance. The public homepage presents coaching services, courses, client stories, blog content and contact navigation.
 
-<p>
-<strong>Platform:</strong> WordPress
-</p>
+## Development scope
 
-</div>
+- Full WordPress website development, customization and redesign.
+- Website functionality and third-party plugin/API integration work, as reported by the project team.
+- Ongoing website maintenance.
 
-<hr>
+The exact custom features, API endpoints and individual plugin configuration responsibilities have not been supplied. Design inputs were described as client mockups or an existing theme; the precise source is not confirmed.
 
-## 📌 Project Summary
+## Technology overview
 
-This is a professional site offering a number of therapies and coaching; allowing users to explore and benefit from services to heal and develop themselves.
+WordPress, WooCommerce, PHP, MySQL, ElementsKit, jQuery and LiteSpeed were detected in the supplied technology screenshots. See the detailed technology overview for the distinction between detected tools and confirmed responsibilities.
 
-Therapies offered include Psych-K® Therapy, MAP Method™, Hypnotherapy and EFT Tapping. The design aims to convey serenity and facilitate a trustworthy user experience.
+## Documentation
 
-Good communication of service provision was required alongside good trust and a view to stimulating users to enquire about and participate in courses.
+- [Website architecture](architecture/website-architecture.md)
+- [Project workflow](architecture/project-specific-workflow.md)
+- [Project case study](docs/project-case-study.md)
+- [Technology overview](docs/technology-overview.md)
+- [Quality and scope](docs/quality-and-scope.md)
+- [Screenshot guidance](screenshots/README.md)
 
-<hr>
-
-## 🎯 Objectives
-
-- Good communication of therapy and coaching provision.
-- Convey trust via a serene and professional design.
-- Increase enquires and participation in courses.
-- Provide an adaptable WordPress site to allow easy updating of content.
-
-<hr>
-
-## ⚙️ Features & Bespoke Development
-
-### Services & Therapy
-
-- Informational pages for each therapy type.
-- Easy access to sub-menu options for different services.
-- User-friendly information to enhance both comprehension and comfort.
-
-### Enquiry/Lead Generation
-
-- Highly visible enquiry and contact buttons.
-- Straightforward enquire process.
-- Non-intrusive conversion area.
-
-### Courses & User Experience
-
-- Areas of the site highlighting provision of courses.
-- User testimonials used to instil trust and further establish an emotional link.
-- Information organised to reinforce trust.
-
-### Wellbeing Themed Design
-
-- Soft colour scheme.
-- Legible and well spaced fonts.
-- Design that is consistent with wellbeing and mental health ethos.
-
-### Responsive & Optimised
-
-- Adaptable to desktop, tablet and mobile.
-- Website graphics and assets are optimised to ensure quick page load times.
-- Facilitates effortless access to information particularly on highly informational web pages.
-
-<hr>
-
-## 🏢 About the Business & Brand
-
-Caroline Connor offers coaching and trauma aware therapies to help people explore, heal and develop.
-
-Her website facilitates:
-
-- Individual therapy
-- Wellness and alternative therapies
-- Training courses
-- Establishing and maintaining trust
-
-As previously mentioned, serenity, kindness, professionalism and good communication are integral to good mental health and coaching practice.
-
-<hr>
-
-## 🛠️ Tools Used
-
-| Category | Technology / Details |
-|---|---|
-| CMS | WordPress |
-| Front-end coding | HTML, CSS and JavaScript |
-| Site content | Information on services, training courses and blog, plus user experience testimonials. |
-| Forms | Contact and enquiry forms. |
-| Performance | Optimised for speed and mobile friendliness. |
-
-<hr>
-
-## 🚀 Achievements
-
-- Good service provision communication
-- Good trust establishment and emotional link
-- Better enquire and user engagement
-- Ease of updating content
-- Providence of a good platform for further development.
-
-<hr>
-
-## 👩‍💻 Author
-
-**Anjali Khare**
-
-Portfolio and exemplar use only.
-
-<hr>
-
-<div align="left">
-
-<a href="https://carolineconnor.com.au" target="_blank">🌐 Visit Caroline Connor</a>
-
-</div>
+This repository is a public portfolio case study, not a deployable copy of the client website. The banner is an illustrative portfolio composition.
